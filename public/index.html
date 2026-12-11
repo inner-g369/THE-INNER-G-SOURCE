@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="The Inner-G Source — an AI assistant for research, programming, development, and analytical thinking."
+    >
+
+    <meta name="theme-color" content="#101820">
+
+    <title>The Inner-G Source</title>
+
+    <!-- Main Application Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Syntax Highlighting Theme -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css"
+    >
+
+    <!-- Markdown Renderer -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"
+        defer
+    ></script>
+
+    <!-- HTML Sanitizer -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js"
+        defer
+    ></script>
+
+    <!-- Code Syntax Highlighter -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"
+        defer
+    ></script>
+
+    <!-- Application JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-header">
+
+                <div class="brand">
+                    <span class="brand-name">INNER-G</span>
+                    <span class="brand-subtitle">THE SOURCE</span>
+                </div>
+
+                <button
+                    class="new-chat-button"
+                    id="newChatButton"
+                    type="button"
+                >
+                    <span>+</span>
+                    New Conversation
+                </button>
+
+            </div>
+
+            <!-- Conversation History -->
+            <div class="chat-history-section">
+
+                <h3 class="sidebar-section-title">
+                    Conversation History
+                </h3>
+
+                <div id="chatHistory" class="chat-history"></div>
+
+            </div>
+
+            <div class="sidebar-footer">
+                <span>THE INNER-G SOURCE</span>
+                <span>Version 1.0</span>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN APPLICATION -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="main-header">
+
+                <div class="header-title">
+                    <h1>The Inner-G Source</h1>
+                    <span class="assistant-status">
+                        AI Assistant
+                    </span>
+                </div>
+
+            </header>
+
+
+            <!-- CHAT AREA -->
+            <section class="chat-container" id="chatContainer">
+
+                <!-- WELCOME SCREEN -->
+                <div
+                    class="welcome-screen"
+                    id="welcomeScreen"
+                >
+
+                    <div class="welcome-content">
+
+                        <h2>Welcome to The Inner-G Source</h2>
+
+                        <p>
+                            A source for knowledge, research,
+                            reasoning, programming, and development.
+                        </p>
+
+                        <p class="welcome-subtext">
+                            What would you like to explore today?
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONVERSATION MESSAGES -->
+                <div
+                    class="messages"
+                    id="messages"
+                    aria-live="polite"
+                    aria-label="Conversation messages"
+                ></div>
+
+            </section>
+
+
+            <!-- MESSAGE COMPOSER -->
+            <footer class="composer-container">
+
+                <div class="message-composer">
+
+                    <!-- Attachment Button -->
+                    <button
+                        type="button"
+                        id="attachmentButton"
+                        class="attachment-button"
+                        aria-label="Attachments"
+                        title="Attachments"
+                    >
+                        +
+                    </button>
+
+                    <!-- Message Input -->
+                    <textarea
+                        id="messageInput"
+                        class="message-input"
+                        placeholder="Ask anything..."
+                        rows="1"
+                        aria-label="Type your message"
+                    ></textarea>
+
+                    <!-- Send Button -->
+                    <button
+                        type="button"
+                        id="sendButton"
+                        class="send-button"
+                        aria-label="Send message"
+                        title="Send message"
+                    >
+                        ↑
+                    </button>
+
+                </div>
+
+                <div class="disclaimer">
+                    The Inner-G Source can make mistakes.
+                    Verify important information.
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
+
